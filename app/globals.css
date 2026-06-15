@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 120 14% 97%;
+  --foreground: 140 16% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 140 16% 10%;
+  --primary: 158 64% 26%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 43 18% 92%;
+  --secondary-foreground: 140 16% 10%;
+  --muted: 130 10% 92%;
+  --muted-foreground: 140 8% 39%;
+  --accent: 196 74% 42%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 4 72% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 135 13% 86%;
+  --input: 135 13% 86%;
+  --ring: 158 64% 26%;
+}
+
+.dark {
+  --background: 145 15% 8%;
+  --foreground: 125 13% 92%;
+  --card: 145 14% 11%;
+  --card-foreground: 125 13% 92%;
+  --primary: 155 58% 46%;
+  --primary-foreground: 150 20% 7%;
+  --secondary: 145 11% 17%;
+  --secondary-foreground: 125 13% 92%;
+  --muted: 145 10% 16%;
+  --muted-foreground: 130 8% 66%;
+  --accent: 193 71% 47%;
+  --accent-foreground: 150 20% 7%;
+  --destructive: 4 68% 52%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 145 10% 20%;
+  --input: 145 10% 20%;
+  --ring: 155 58% 46%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
